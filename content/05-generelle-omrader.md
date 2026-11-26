@@ -5,7 +5,7 @@ topic: multiple-integraler
 exam_weight: high
 exam_weight_note: "Grenser/bytte av rekkefølge på 3 av 4 sett: Prøve 2025 2 (x-enkelt), V2026-mai 11a (bytt dx og dy), V2026-feb 2 (variable grenser); også F27 oppg. 8, 19 og F28 oppg. 28, 37"
 builds_on: [04-dobbeltintegral-rektangel]
-used_in: [06-anvendelser-dobbeltintegral, 07-polarkoordinater-dobbeltintegral, 09-trippelintegraler-kartesisk, 22-greens-teorem]
+used_in: [06-anvendelser-dobbeltintegral, 07-polarkoordinater-dobbeltintegral, 09-trippelintegraler-kartesisk, 13-numerisk-integrasjon, 22-greens-teorem]
 sources: ["IMAX3012.pdf", "Forelesning2.pdf", "Forelesning27.pdf", "Forelesning28.pdf", "25Prove_IMAx3012_LF.pdf", "26Kont_IMAx3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf"]
 ---
 

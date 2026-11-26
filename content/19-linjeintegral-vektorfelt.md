@@ -4,8 +4,8 @@ title: Linjeintegral av vektorfelt, arbeid og fundamentalteoremet for linjeinteg
 topic: vektorfelt
 exam_weight: high
 exam_weight_note: "Flervalg på alle 4 sett: H2025 8 (arbeid rundt sirkel, −8π), V2026-feb 6 (langs y = x²), V2026-mai 6 (via Green), Prøve 2025 9 (konservativt felt rundt sirkel); F27 oppg. 2, 14 og F28 oppg. 24c, 34"
-builds_on: [14-linjeintegral-skalarfelt, 17-vektorfelt-og-gradient]
-used_in: [20-konservative-felt-potensial, 22-greens-teorem, 25-stokes-teorem]
+builds_on: [02-partiellderiverte-og-nivakurver, 14-linjeintegral-skalarfelt, 17-vektorfelt-og-gradient]
+used_in: [20-konservative-felt-potensial, 21-fluks-2d, 22-greens-teorem, 25-stokes-teorem]
 sources: ["IMAX3012.pdf", "Forelesning13.pdf", "Forelesning27.pdf", "Forelesning28.pdf", "Høst2025_IMAA3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "25Prove_IMAx3012_LF.pdf", "26Kont_IMAx3012_LF.pdf"]
 ---
 

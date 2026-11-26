@@ -4,7 +4,7 @@ title: Varmeligningen numerisk – semidiskretisering, eksplisitt Euler, stabili
 topic: numeriske-metoder
 exam_weight: high
 exam_weight_note: "H2025 12 er et helt langsvar om denne koden: indeksering u[p,q], stabilitetskravet c²dt/dx² < 0.5 (minste N, største m) og å legge til et kildeledd. Ingen av de andre settene har tilsvarende, men eksplisitt tidssteg kommer tilbake i EVM med tid (side 34)."
-builds_on: [29-differanseformler-dirichlet, 26-pde-typer-og-klassifisering]
+builds_on: [13-numerisk-integrasjon, 26-pde-typer-og-klassifisering, 28-varmeligningen-bevaringslov, 29-differanseformler-dirichlet, 30-neumann-fiktivt-punkt]
 used_in: [34-evm-2d-og-tid]
 sources: ["IMAX3012.pdf", "Forelesning22.pdf", "25Ord_IMAx3012.pdf", "Høst2025_IMAA3012_LF.pdf"]
 ---

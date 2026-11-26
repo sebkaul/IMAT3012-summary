@@ -9,8 +9,10 @@ used_in:
   [
     04-dobbeltintegral-rektangel,
     07-polarkoordinater-dobbeltintegral,
+    08-variabelbytte-jacobi,
     10-sylinderkoordinater,
     13-numerisk-integrasjon,
+    14-linjeintegral-skalarfelt,
   ]
 sources:
   [

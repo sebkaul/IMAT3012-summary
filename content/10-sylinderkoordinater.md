@@ -4,8 +4,8 @@ title: Trippelintegraler i sylinderkoordinater – dV = r dz dr dθ
 topic: multiple-integraler
 exam_weight: high
 exam_weight_note: "På alle 4 sett: H2025 11d + 13d (volum), V2026-feb 12a (kjegle) + 13d (sylinder om y-aksen), V2026-mai 12 (sylinderflate), Prøve 2025 8a–b (masse/tyngdepunkt) + 3c (tplquad)"
-builds_on: [07-polarkoordinater-dobbeltintegral, 08-variabelbytte-jacobi, 09-trippelintegraler-kartesisk]
-used_in: [12-tyngdepunkt-og-treghetsmoment, 13-numerisk-integrasjon, 24-divergenssetningen]
+builds_on: [03-integrasjon-og-polar-repetisjon, 07-polarkoordinater-dobbeltintegral, 08-variabelbytte-jacobi, 09-trippelintegraler-kartesisk]
+used_in: [11-kulekoordinater, 12-tyngdepunkt-og-treghetsmoment, 13-numerisk-integrasjon, 15-parametriske-flater, 24-divergenssetningen]
 sources: ["IMAX3012.pdf", "Forelsening6.pdf", "Formelark_Matte3.pdf", "Høst2025_IMAA3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "25Prove_IMAx3012_LF.pdf"]
 ---
 

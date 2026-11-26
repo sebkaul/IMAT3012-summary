@@ -6,7 +6,7 @@ exam_weight: high
 exam_weight_note: "Flervalg på 2 av 4 sett: H2025 1 (kurvelengde, helix) og V2026-feb 1 (parametrisering av hel ellipse); parametrisering av kurver brukes i alle linjeintegral-/Stokes-oppgaver; F27 oppg. 7 og F28 oppg. 22, 34"
 builds_on:
   [02-partiellderiverte-og-nivakurver, 03-integrasjon-og-polar-repetisjon]
-used_in: [19-linjeintegral-vektorfelt, 21-fluks-2d, 25-stokes-teorem]
+used_in: [15-parametriske-flater, 19-linjeintegral-vektorfelt, 21-fluks-2d, 25-stokes-teorem]
 sources:
   [
     "IMAX3012.pdf",

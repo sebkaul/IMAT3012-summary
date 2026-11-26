@@ -4,7 +4,7 @@ title: Formelarket (Vedlegg A) og Python-formelarket – hva står der, og hva m
 topic: formelark
 exam_weight: high
 exam_weight_note: "LF viser eksplisitt til formelarket i H2025 6, V2026-feb 4 og V2026-mai 9 (identiteter). A.3/A.4/A.5 trengs i nesten alle integral- og flateoppgaver, og Python-arket dekker dblquad/tplquad/sympy (H2025 11, V2026-feb 13, Prøve 3). Å vite hva som står på arket, og hva som mangler, sparer tid på eksamen."
-builds_on: [01-vektorer-og-plan, 18-divergens-curl-laplace, 24-divergenssetningen, 32-evm-prinsipp]
+builds_on: [01-vektorer-og-plan, 18-divergens-curl-laplace, 24-divergenssetningen, 25-stokes-teorem, 32-evm-prinsipp, 34-evm-2d-og-tid]
 used_in: []
 sources: ["Formelark_Matte3.pdf", "IMAX3012.pdf", "formelarkpython.py", "Høst2025_IMAA3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "26Kont_IMAx3012_LF.pdf"]
 ---

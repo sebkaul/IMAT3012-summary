@@ -4,7 +4,7 @@ title: Numerisk integrasjon i Python – midtpunktregel, dblquad/tplquad og Dela
 topic: multiple-integraler
 exam_weight: high
 exam_weight_note: "Delaunay-kode på 3 av 4 sett (V2026-feb 11, 9 poeng; V2026-mai 7; Prøve 2025 5); dblquad/tplquad/sympy i langsvar på alle 4 (H2025 11b–d, V2026-feb 13b–d, Prøve 2025 3); F27 oppg. 10, F28 oppg. 25"
-builds_on: [04-dobbeltintegral-rektangel, 05-generelle-omrader, 09-trippelintegraler-kartesisk, 10-sylinderkoordinater]
+builds_on: [03-integrasjon-og-polar-repetisjon, 04-dobbeltintegral-rektangel, 05-generelle-omrader, 09-trippelintegraler-kartesisk, 10-sylinderkoordinater]
 used_in: [16-flateintegraler, 31-varmeligning-semidiskretisering]
 sources: ["IMAX3012.pdf", "Forelsening4.pdf", "Forelesning7.pdf", "formelarkpython.py", "Forelesning27.pdf", "Forelesning28.pdf", "26KontFebruar_IMAx3012_LF.pdf", "26Kont_IMAx3012_LF.pdf", "25Prove_IMAx3012_LF.pdf", "Høst2025_IMAA3012_LF.pdf"]
 ---

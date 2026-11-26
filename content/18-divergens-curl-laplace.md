@@ -5,7 +5,7 @@ topic: vektorfelt
 exam_weight: high
 exam_weight_note: "Flervalg på alle 3 ordinære/kont-sett, ofte 2–3 oppgaver per sett: H2025 3, 4, 6; V2026-feb 4; V2026-mai 5, 9; div/curl også som delsteg i Gauss/Stokes-langsvar (V2026-feb 12b, Prøve 2025 11); F27 oppg. 6, 18 og F28 oppg. 24, 33"
 builds_on: [01-vektorer-og-plan, 17-vektorfelt-og-gradient]
-used_in: [20-konservative-felt-potensial, 22-greens-teorem, 24-divergenssetningen, 25-stokes-teorem, 26-pde-typer-og-klassifisering]
+used_in: [20-konservative-felt-potensial, 22-greens-teorem, 24-divergenssetningen, 25-stokes-teorem, 26-pde-typer-og-klassifisering, 35-formelark]
 sources: ["IMAX3012.pdf", "Forelesning11.pdf", "Formelark_Matte3.pdf", "Forelesning27.pdf", "Forelesning28.pdf", "Høst2025_IMAA3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "26Kont_IMAx3012_LF.pdf", "25Prove_IMAx3012_LF.pdf"]
 ---
 

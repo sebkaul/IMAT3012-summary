@@ -5,7 +5,7 @@ topic: repetisjon
 exam_weight: medium
 exam_weight_note: "Kryssprodukt av tangentvektorer i langsvar på 3 av 4 sett (H2025 11a, V2026-feb 13a, V2026-mai 12b); planlikning ikke spurt direkte på eksamen"
 builds_on: []
-used_in: [02-partiellderiverte-og-nivakurver, 06-anvendelser-dobbeltintegral, 15-parametriske-flater, 16-flateintegraler, 18-divergens-curl-laplace, 23-fluksintegraler-3d]
+used_in: [02-partiellderiverte-og-nivakurver, 03-integrasjon-og-polar-repetisjon, 06-anvendelser-dobbeltintegral, 15-parametriske-flater, 16-flateintegraler, 18-divergens-curl-laplace, 23-fluksintegraler-3d, 35-formelark]
 sources: ["IMAX3012.pdf", "Forelesning1.pdf", "Forelesning28.pdf", "Forelesning 14.pdf", "Høst2025_IMAA3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "26Kont_IMAx3012_LF.pdf", "Forelesning27.pdf"]
 ---
 

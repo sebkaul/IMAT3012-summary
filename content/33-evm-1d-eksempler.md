@@ -4,7 +4,7 @@ title: EVM i 1D – randceller, kildeledd og gjennomregnede stav-eksempler
 topic: numeriske-metoder
 exam_weight: high
 exam_weight_note: "V2026-mai 13 er et helt langsvar: skisse med P/W/E/w/e/δx, M og b fra koeffisienttabellen, og en endring i EVM-koden. V2026-feb 5 er flervalg om kode med randverdier inn via F[0] og F[-1]. Forelesning27 oppgave 15 har samme oppsett."
-builds_on: [32-evm-prinsipp, 27-initial-og-randbetingelser]
+builds_on: [27-initial-og-randbetingelser, 28-varmeligningen-bevaringslov, 30-neumann-fiktivt-punkt, 32-evm-prinsipp]
 used_in: [34-evm-2d-og-tid]
 sources: ["IMAX3012.pdf", "Forelesning24.pdf", "26Kont_IMAx3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "Forelesning27.pdf", "Forelesning26.pdf"]
 ---

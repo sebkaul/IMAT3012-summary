@@ -4,7 +4,7 @@ title: Flateintegraler av funksjoner og arealet av parametriske flater
 topic: kurver-og-flater
 exam_weight: high
 exam_weight_note: "Langsvar på 2 av 4 sett med samme oppsett: H2025 11b–c (areal 19π/3, z̄ med dblquad) og V2026-feb 13b–c (areal, treghetsmoment av flate); F27 oppg. 20 og F28 oppg. 36"
-builds_on: [01-vektorer-og-plan, 06-anvendelser-dobbeltintegral, 08-variabelbytte-jacobi, 15-parametriske-flater]
+builds_on: [01-vektorer-og-plan, 06-anvendelser-dobbeltintegral, 08-variabelbytte-jacobi, 12-tyngdepunkt-og-treghetsmoment, 13-numerisk-integrasjon, 15-parametriske-flater]
 used_in: [12-tyngdepunkt-og-treghetsmoment, 23-fluksintegraler-3d]
 sources: ["IMAX3012.pdf", "Forelesning9.pdf", "Formelark_Matte3.pdf", "Forelesning27.pdf", "Forelesning28.pdf", "Høst2025_IMAA3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf"]
 ---

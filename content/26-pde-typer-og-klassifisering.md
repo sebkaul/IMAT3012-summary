@@ -4,8 +4,8 @@ title: PDE – definisjon, orden, linearitet og klassifisering (elliptisk/parabo
 topic: pde
 exam_weight: medium
 exam_weight_note: "Flervalg i alle sett: sjekk om en funksjon løser en PDE (H2025 9, V2026-mai 8) eller finn f i Poisson (V2026-feb 9, Prøve 12). Prøve 13 er initialverdiproblem for bølgeligningen. Ren klassifisering etter a²−4b er ikke gitt direkte på noen av de fire settene, men står i notater og forelesning."
-builds_on: [18-divergens-curl-laplace]
-used_in: [27-initial-og-randbetingelser, 28-varmeligningen-bevaringslov, 29-differanseformler-dirichlet]
+builds_on: [02-partiellderiverte-og-nivakurver, 18-divergens-curl-laplace]
+used_in: [27-initial-og-randbetingelser, 28-varmeligningen-bevaringslov, 29-differanseformler-dirichlet, 31-varmeligning-semidiskretisering]
 sources: ["IMAX3012.pdf", "Forelsening19.pdf", "Høst2025_IMAA3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "26Kont_IMAx3012.pdf", "26Kont_IMAx3012_LF.pdf", "25Prove_IMAx3012_LF.pdf"]
 ---
 

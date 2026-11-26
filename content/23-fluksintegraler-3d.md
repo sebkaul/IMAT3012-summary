@@ -4,7 +4,7 @@ title: Fluksintegraler i 3D – orientering, grafer og parametriserte flater
 topic: integralteoremer
 exam_weight: high
 exam_weight_note: "Langsvar på alle 3 ordinære/kont-sett: V2026-mai 12b–c (fluks gjennom topp, bunn og vegg), H2025 13c (fluks gjennom bunndisk), V2026-feb 12c (fluks gjennom lokk) + 7 (alternativ med r_u × r_v); Prøve 2025 11 (alternativ via disk)"
-builds_on: [01-vektorer-og-plan, 15-parametriske-flater, 16-flateintegraler, 21-fluks-2d]
+builds_on: [01-vektorer-og-plan, 11-kulekoordinater, 15-parametriske-flater, 16-flateintegraler, 21-fluks-2d]
 used_in: [24-divergenssetningen, 25-stokes-teorem]
 sources: ["IMAX3012.pdf", "Forelesning 14.pdf", "26Kont_IMAx3012_LF.pdf", "Høst2025_IMAA3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "25Prove_IMAx3012_LF.pdf"]
 ---

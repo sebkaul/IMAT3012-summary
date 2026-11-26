@@ -4,8 +4,8 @@ title: Endeligvolum-metoden (EVM) – prinsipp, notasjon og den diskretiserte li
 topic: numeriske-metoder
 exam_weight: high
 exam_weight_note: "EVM er med i tre av fire sett. V2026-feb 5 er flervalg der du leser EVM-kode (antall KV, randverdier, kilde). V2026-mai 13 er langsvar om EVM-stav (side 33). Repetisjonsoppgave 15 i Forelesning27 er også EVM. Denne siden gir prinsippet og aP-likningen som alt annet bygger på."
-builds_on: [24-divergenssetningen, 28-varmeligningen-bevaringslov, 29-differanseformler-dirichlet]
-used_in: [33-evm-1d-eksempler, 34-evm-2d-og-tid]
+builds_on: [21-fluks-2d, 22-greens-teorem, 24-divergenssetningen, 28-varmeligningen-bevaringslov, 29-differanseformler-dirichlet]
+used_in: [33-evm-1d-eksempler, 34-evm-2d-og-tid, 35-formelark]
 sources: ["IMAX3012.pdf", "Forelsening23.pdf", "26KontFebruar_IMAx3012_LF.pdf", "26KontFebruar_IMAx3012.pdf", "Forelesning27.pdf"]
 ---
 

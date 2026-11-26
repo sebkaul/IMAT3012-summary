@@ -11,6 +11,7 @@ used_in:
     06-anvendelser-dobbeltintegral,
     09-trippelintegraler-kartesisk,
     13-numerisk-integrasjon,
+    20-konservative-felt-potensial,
     22-greens-teorem,
   ]
 sources:

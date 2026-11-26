@@ -4,7 +4,7 @@ title: Greens teorem – arbeidsform, fluksform, områder med hull og areal
 topic: integralteoremer
 exam_weight: high
 exam_weight_note: "V2026-mai 6 (arbeid rundt kvadrat via Green); løsningsvei i H2025 8 og Prøve 2025 9; F27 oppg. 2 og F28 oppg. 23; Greens fluksform er 2D-versjonen av Gauss (side 24)"
-builds_on: [05-generelle-omrader, 07-polarkoordinater-dobbeltintegral, 19-linjeintegral-vektorfelt, 20-konservative-felt-potensial, 21-fluks-2d]
+builds_on: [04-dobbeltintegral-rektangel, 05-generelle-omrader, 07-polarkoordinater-dobbeltintegral, 18-divergens-curl-laplace, 19-linjeintegral-vektorfelt, 20-konservative-felt-potensial, 21-fluks-2d]
 used_in: [24-divergenssetningen, 25-stokes-teorem, 32-evm-prinsipp]
 sources: ["IMAX3012.pdf", "Forelesning15.pdf", "Formelark_Matte3.pdf", "Forelesning27.pdf", "Forelesning28.pdf", "26Kont_IMAx3012_LF.pdf", "25Prove_IMAx3012_LF.pdf", "Høst2025_IMAA3012_LF.pdf"]
 ---
