@@ -6,7 +6,7 @@ exam_weight: medium
 exam_weight_note: "Partiellderivasjon er kjernen i PDE-flervalget på alle 4 sett (H2025 9, V2026-feb 9, V2026-mai 8, Prøve 12–13); parametrisering av linjestykke/graf i linjeintegraler (V2026-feb 6); kontinuitet og nivåkurver ikke spurt direkte"
 builds_on: [01-vektorer-og-plan]
 used_in: [14-linjeintegral-skalarfelt, 17-vektorfelt-og-gradient, 19-linjeintegral-vektorfelt, 26-pde-typer-og-klassifisering]
-sources: ["IMAX3012.pdf", "Forelesning1.pdf", "Forelesning11.pdf", "Forelesning12.pdf", "Forelesning13.pdf", "25Prove_IMAx3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "Høst2025_IMAA3012_LF.pdf", "Forelesning28.pdf"]
+sources: ["IMAX3012.pdf", "Forelesning1.pdf", "Forelesning11.pdf", "Forelesning12.pdf", "Forelesning13.pdf", "25Prove_IMAx3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "Høst2025_IMAA3012_LF.pdf", "Forelesning28.pdf", "Formelark_Matte3.pdf", "26Kont_IMAx3012_LF.pdf"]
 ---
 
 ## Pretest

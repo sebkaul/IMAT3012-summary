@@ -6,7 +6,7 @@ exam_weight: high
 exam_weight_note: "Flervalg på 3 av 4 sett: H2025 2 (trekant i polar), V2026-feb 3 (trekant, r0 og α(r)), V2026-mai 1 (halvdisk); pluss Prøve 2025 4 (forskjøvet polar); F27 oppg. 4, 17 og F28 oppg. 27, 39"
 builds_on: [03-integrasjon-og-polar-repetisjon, 05-generelle-omrader]
 used_in: [08-variabelbytte-jacobi, 10-sylinderkoordinater, 12-tyngdepunkt-og-treghetsmoment, 22-greens-teorem]
-sources: ["IMAX3012.pdf", "Forelsening3.pdf", "Forelesning27.pdf", "Forelesning28.pdf", "Høst2025_IMAA3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "26Kont_IMAx3012_LF.pdf"]
+sources: ["IMAX3012.pdf", "Forelsening3.pdf", "Forelesning27.pdf", "Forelesning28.pdf", "Høst2025_IMAA3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "26Kont_IMAx3012_LF.pdf", "25Prove_IMAx3012_LF.pdf"]
 ---
 
 ## Pretest

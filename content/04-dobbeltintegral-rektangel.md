@@ -23,6 +23,7 @@ sources:
     "25Prove_IMAx3012_LF.pdf",
     "26Kont_IMAx3012_LF.pdf",
     "Forelsening4.pdf",
+    "Formelark_Matte3.pdf",
   ]
 ---
 

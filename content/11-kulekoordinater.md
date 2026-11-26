@@ -6,7 +6,7 @@ exam_weight: high
 exam_weight_note: "V2026-mai 4 (likning i kulekoord.) og 11b–c (konverter kvartkule og tetraeder); Prøve 2025 7 (volum av kuleoktant); F27 oppg. 5 og F28 oppg. 40"
 builds_on: [08-variabelbytte-jacobi, 09-trippelintegraler-kartesisk, 10-sylinderkoordinater]
 used_in: [12-tyngdepunkt-og-treghetsmoment, 15-parametriske-flater, 23-fluksintegraler-3d]
-sources: ["IMAX3012.pdf", "Forelsening6.pdf", "Formelark_Matte3.pdf", "Forelesning27.pdf", "Forelesning28.pdf", "26Kont_IMAx3012_LF.pdf", "25Prove_IMAx3012_LF.pdf"]
+sources: ["IMAX3012.pdf", "Forelsening6.pdf", "Formelark_Matte3.pdf", "Forelesning27.pdf", "Forelesning28.pdf", "26Kont_IMAx3012_LF.pdf", "25Prove_IMAx3012_LF.pdf", "Forelesning5.pdf"]
 ---
 
 ## Pretest
