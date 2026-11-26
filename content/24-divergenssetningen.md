@@ -4,7 +4,7 @@ title: Divergenssetningen (Gauss' teorem) – lukking, gradientversjon og anvend
 topic: integralteoremer
 exam_weight: high
 exam_weight_note: "Langsvar i alle fire sett: H2025 13d (Φ2 via Gauss), V2026-feb 12d (S1 via Gauss), V2026-mai 12 (kontroll 135π), Prøve 2025 10 (boks, 225). Brukes i tillegg i alle utledninger av bevaringslover (H2025 10, V2026-feb 10, Prøve 14)."
-builds_on: [11-trippelintegraler, 18-divergens-curl-laplace, 22-greens-teorem, 23-fluksintegraler-3d]
+builds_on: [09-trippelintegraler-kartesisk, 18-divergens-curl-laplace, 22-greens-teorem, 23-fluksintegraler-3d]
 used_in: [25-stokes-teorem, 28-varmeligningen-bevaringslov, 32-evm-prinsipp]
 sources: ["IMAX3012.pdf", "Forelesning16.pdf", "Høst2025_IMAA3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "26Kont_IMAx3012_LF.pdf", "25Prove_IMAx3012_LF.pdf", "Forelesning27.pdf"]
 ---

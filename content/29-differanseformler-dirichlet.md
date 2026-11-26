@@ -6,7 +6,7 @@ exam_weight: low
 exam_weight_note: "Ingen av de fire settene ber om å sette opp et Dirichlet-RVP med differanser. Differanseformlene er likevel grunnlaget for varmelikningskoden og stabilitetskravet i H2025 12 (side 31), og tridiagonal-strukturen går igjen i EVM (V2026-mai 13, side 33). Jacobi og Gauss–Seidel er bare i forelesningen, ikke på eksamen."
 builds_on: [26-pde-typer-og-klassifisering, 27-initial-og-randbetingelser]
 used_in: [30-neumann-fiktivt-punkt, 31-varmeligning-semidiskretisering, 32-evm-prinsipp]
-sources: ["IMAX3012.pdf", "Forelesning21.pdf"]
+sources: ["IMAX3012.pdf", "Forelesning21.pdf", "Forelesning27.pdf"]
 ---
 
 ## Pretest

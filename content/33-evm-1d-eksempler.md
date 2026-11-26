@@ -30,7 +30,7 @@ Den generelle EVM-likningen fra side 32 er uendret: $k$ tar plassen til $\Gamma$
 - **Konstant kilde**: $\iiint_{KV}q\,dV=qA\delta x$ gir $S_u=qA\delta x$ i alle celler. I randcellene blir det $S_u=\frac{2kA}{\delta x}T_V+qA\delta x$. [Forelesning24.pdf, lysbilde 13–14]
 - **Romvarierende kilde**: $S_u=A\int_{x_w}^{x_e}S(x)\,dx$. Bruker du midtpunktverdien $S(x_P)A\delta x$ i stedet, legger du inn litt for lite energi (396 W mot 400 W i eksempelet). [Forelesning24.pdf, lysbilde 19, 21]
 - **Energiregnskap**: teleskoperingen garanterer at fluksen ut gjennom endene er lik den kilden du *faktisk* la inn. [Forelesning24.pdf, lysbilde 21]
-- **Isolert ende (Neumann)**: ingen fluks gjennom randen, så randcellen får verken $S_u$ eller $S_P$ fra randen og bare sin indre nabo. Eksempel: $T_1^{n+1}=T_1^n+r(T_2^n-T_1^n)$. [Forelesning26.pdf, lysbilde «Et gjennomregnet tidssteg»]
+- **Isolert ende (Neumann)**: ingen fluks gjennom randen, så randcellen får verken $S_u$ eller $S_P$ fra randen og bare sin indre nabo. Eksempel: $T_1^{n+1}=T_1^n+r(T_2^n-T_1^n)$. [Forelesning26.pdf, lysbilde 9]
 - **Systemform**: $-a_WT_W+a_PT_P-a_ET_E=S_u$ i hver node gir $M\mathbf{T}=\mathbf{b}$, der $M$ er tridiagonal med $a_P$ på diagonalen og $-a_W$, $-a_E$ ved siden av. [26Kont_IMAx3012_LF.pdf, s. 11–12]
 
 ## Visuals
@@ -113,7 +113,7 @@ $$S_u=A\int_{x_w}^{x_e}S(x)\,dx\qquad(\text{konstant }q:\ S_u=qA\,\delta x)$$
 **A:** $400(1^3-0.8^3)=195.2$ W integrert, og $194.4$ W med midtpunktregel. [Forelesning24.pdf, lysbilde 19]
 
 **Q:** Hvordan ser randcellen ut for en isolert ende?
-**A:** Ingen fluks inn eller ut, så $a_W=0$ og ingen randkilde. Cellen kobles bare til sin indre nabo. [Forelesning26.pdf, lysbilde «Et gjennomregnet tidssteg»]
+**A:** Ingen fluks inn eller ut, så $a_W=0$ og ingen randkilde. Cellen kobles bare til sin indre nabo. [Forelesning26.pdf, lysbilde 9]
 
 ## Sources
 - [IMAX3012.pdf, s. 141–148]
@@ -121,4 +121,4 @@ $$S_u=A\int_{x_w}^{x_e}S(x)\,dx\qquad(\text{konstant }q:\ S_u=qA\,\delta x)$$
 - [26Kont_IMAx3012_LF.pdf, s. 10–12]
 - [26KontFebruar_IMAx3012_LF.pdf, s. 4]
 - [Forelesning27.pdf, Oppgave 15, Løsning 15]
-- [Forelesning26.pdf, lysbilde «Et gjennomregnet tidssteg»]
+- [Forelesning26.pdf, lysbilde 9]

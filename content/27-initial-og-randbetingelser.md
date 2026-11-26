@@ -4,7 +4,7 @@ title: Initial- og randbetingelser – Cauchy, Dirichlet, Neumann, Robin
 topic: pde
 exam_weight: medium
 exam_weight_note: "Små utfyllingspoeng i alle fire sett: H2025 10 (Robin, Neumann ved h=0), V2026-feb 10 (Cauchy, Robin), V2026-mai 10 (Neumann), Prøve 14 (Robin, v·n=0). Prøve 13 ber i tillegg om å formulere u(x,0) og u_t(x,0). Lett å score, lett å bomme på navnet."
-builds_on: [26-pde-typer-og-klassifisering, 03-partiellderiverte-og-gradient]
+builds_on: [26-pde-typer-og-klassifisering, 02-partiellderiverte-og-nivakurver]
 used_in: [28-varmeligningen-bevaringslov, 29-differanseformler-dirichlet, 30-neumann-fiktivt-punkt, 33-evm-1d-eksempler]
 sources: ["IMAX3012.pdf", "Forelsening19.pdf", "Forelesning20.pdf", "Høst2025_IMAA3012_LF.pdf", "26KontFebruar_IMAx3012_LF.pdf", "26Kont_IMAx3012_LF.pdf", "25Prove_IMAx3012_LF.pdf", "Forelesning27.pdf"]
 ---
@@ -30,7 +30,7 @@ En PDE har uendelig mange løsninger fordi den generelle løsningen inneholder v
 - **Dirichlet**: $u$ er foreskrevet i hvert punkt på $\partial D$. For varme betyr det at randen holdes på gitt temperatur. [IMAX3012.pdf, s. 125; Forelsening19.pdf, lysbilde 24]
 - **Neumann**: $\partial u/\partial\hat{\mathbf{n}}$ er foreskrevet på $\partial D$, altså gitt varmestrøm. $\partial u/\partial\hat{\mathbf{n}}=0$ betyr isolert rand. [IMAX3012.pdf, s. 125; Forelsening19.pdf, lysbilde 24; Forelesning27.pdf, Løsning 9]
 - **Robin**: $\partial u/\partial\hat{\mathbf{n}}+a\,u$ er foreskrevet på $\partial D$. Randen avgir varme i takt med temperaturforskjellen, som er en kombinasjon av verdien og den normalderiverte. [IMAX3012.pdf, s. 125; Forelsening19.pdf, lysbilde 24; Forelesning27.pdf, Løsning 9]
-- **Robin fra bevaringslov**: med $\mathbf{v}\cdot\hat{\mathbf{n}}=0$ (ingen materialstrøm gjennom randen) blir $\mathbf{J}\cdot\hat{\mathbf{n}}=-\lambda\,\partial\vartheta/\partial\hat{\mathbf{n}}$. Satt lik $\kappa(\vartheta-\vartheta_a)$ gir det $\lambda\,\partial\vartheta/\partial\hat{\mathbf{n}}+\kappa(\vartheta-\vartheta_a)=0$. [Forelesning20.pdf, lysbilde «Randbetingelsen blir en Robin-betingelse»]
+- **Robin fra bevaringslov**: med $\mathbf{v}\cdot\hat{\mathbf{n}}=0$ (ingen materialstrøm gjennom randen) blir $\mathbf{J}\cdot\hat{\mathbf{n}}=-\lambda\,\partial\vartheta/\partial\hat{\mathbf{n}}$. Satt lik $\kappa(\vartheta-\vartheta_a)$ gir det $\lambda\,\partial\vartheta/\partial\hat{\mathbf{n}}+\kappa(\vartheta-\vartheta_a)=0$. [Forelesning20.pdf, lysbilde 15]
 
 ## Visuals
 - **Område med utadrettet normal** · 2D-skisse [Forelsening19.pdf, lysbilde 24]
@@ -125,7 +125,7 @@ Alle ledd har enhet W m⁻². Med $h=0$ blir dette en Neumann-betingelse. [Høst
 ## Sources
 - [IMAX3012.pdf, s. 124–125]
 - [Forelsening19.pdf, lysbilde 21–25]
-- [Forelesning20.pdf, lysbilde «Randbetingelsen blir en Robin-betingelse»]
+- [Forelesning20.pdf, lysbilde 15]
 - [Høst2025_IMAA3012_LF.pdf, s. 7]
 - [26KontFebruar_IMAx3012_LF.pdf, s. 10]
 - [26Kont_IMAx3012_LF.pdf, s. 7]

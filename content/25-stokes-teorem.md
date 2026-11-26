@@ -4,7 +4,7 @@ title: Stokes' teorem – indusert orientering, bytte av flate og Faradays lov
 topic: integralteoremer
 exam_weight: high
 exam_weight_note: "V2026-feb 7 (flervalg, kjegle, 8π), Prøve 2025 11 (curl-fluks 162π/11, tre løsningsveier), V2026-mai 10 (Faraday via Stokes, utfylling). H2025 har ingen direkte Stokes-oppgave, men H2025 8 (−8π) kan kontrolleres med curl."
-builds_on: [18-divergens-curl-laplace, 20-linjeintegraler-vektorfelt, 22-greens-teorem, 23-fluksintegraler-3d, 24-divergenssetningen]
+builds_on: [18-divergens-curl-laplace, 19-linjeintegral-vektorfelt, 22-greens-teorem, 23-fluksintegraler-3d, 24-divergenssetningen]
 used_in: [35-formelark]
 sources: ["IMAX3012.pdf", "Forelesning17.pdf", "26KontFebruar_IMAx3012_LF.pdf", "25Prove_IMAx3012_LF.pdf", "26Kont_IMAx3012_LF.pdf", "Høst2025_IMAA3012_LF.pdf"]
 ---

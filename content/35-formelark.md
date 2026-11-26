@@ -133,7 +133,7 @@ $$a_P\phi_P=\sum a_{nb}\phi_{nb}+S_u,\qquad a_P=\sum a_{nb}-S_P$$
 - **H2025 task 6**: identiteter. (a) $\nabla\cdot(\nabla\times\mathbf{F})=0$ er sann, «formelsamlingen gir». [Høst2025_IMAA3012_LF.pdf, s. 3–4]
 - **V2026-feb task 4**: $\nabla\cdot(\mathbf{v}\times\nabla(xyz))=0$ via formelarket. [26KontFebruar_IMAx3012_LF.pdf, s. 3]
 - **V2026-mai task 9**: $yz+42xz-3xy$ via formelarket. [26Kont_IMAx3012_LF.pdf, s. 6]
-- **H2025 11 / V2026-feb 13 / Prøve 3**: `dblquad`/`tplquad`/`sympy` med syntaksen fra Python-arket (se side 05 og 09). [Høst2025_IMAA3012_LF.pdf, s. 9]
+- **H2025 11 / V2026-feb 13 / Prøve 3**: `dblquad`/`tplquad`/`sympy` med syntaksen fra Python-arket (se side 13). [Høst2025_IMAA3012_LF.pdf, s. 9]
 
 ## Test yourself
 **Q:** Hva er $\nabla\times(\nabla\times\mathbf{v})$ ifølge arket?
