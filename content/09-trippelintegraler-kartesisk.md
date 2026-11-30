@@ -4,12 +4,13 @@ title: Trippelintegraler i kartesiske koordinater – bokser og x/y/z-enkle omr�
 topic: multiple-integraler
 exam_weight: high
 exam_weight_note: "Direkte iterert trippelintegral i H2025 5; volum over boks via Gauss i Prøve 2025 10; lese av kartesisk område før konvertering i V2026-mai 11b–c; F27 oppg. 1, 12 og F28 oppg. 21, 31"
-builds_on: [05-generelle-omrader]
+builds_on: [04-dobbeltintegral-rektangel, 05-generelle-omrader]
 used_in:
   [
     10-sylinderkoordinater,
     11-kulekoordinater,
     12-tyngdepunkt-og-treghetsmoment,
+    13-numerisk-integrasjon,
     24-divergenssetningen,
   ]
 sources:

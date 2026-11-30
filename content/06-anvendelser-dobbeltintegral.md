@@ -4,7 +4,7 @@ title: Anvendelser av dobbeltintegral – areal, volum, gjennomsnittsverdi og fl
 topic: multiple-integraler
 exam_weight: medium
 exam_weight_note: "Volum/areal inngår i langsvar på 3 av 4 sett (H2025 11d+13d volum, V2026-feb 12a volum, V2026-mai 12c areal av disk); flatearealformelen for grafer øves i F28 oppg. 36; gjennomsnitt som tyngdepunkt i H2025 11c"
-builds_on: [01-vektorer-og-plan, 05-generelle-omrader]
+builds_on: [01-vektorer-og-plan, 04-dobbeltintegral-rektangel, 05-generelle-omrader]
 used_in:
   [
     07-polarkoordinater-dobbeltintegral,

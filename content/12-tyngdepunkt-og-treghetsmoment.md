@@ -7,6 +7,7 @@ exam_weight_note: "På alle 4 sett: V2026-mai 2 (tyngdepunkt av plant område), 
 builds_on:
   [
     06-anvendelser-dobbeltintegral,
+    07-polarkoordinater-dobbeltintegral,
     09-trippelintegraler-kartesisk,
     10-sylinderkoordinater,
     11-kulekoordinater,

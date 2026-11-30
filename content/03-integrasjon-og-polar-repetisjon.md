@@ -9,8 +9,10 @@ used_in:
   [
     04-dobbeltintegral-rektangel,
     07-polarkoordinater-dobbeltintegral,
+    08-variabelbytte-jacobi,
     10-sylinderkoordinater,
     13-numerisk-integrasjon,
+    14-linjeintegral-skalarfelt,
   ]
 sources:
   [
@@ -21,6 +23,8 @@ sources:
     "26Kont_IMAx3012_LF.pdf",
     "Høst2025_IMAA3012_LF.pdf",
     "Forelesning28.pdf",
+    "25Prove_IMAx3012_LF.pdf",
+    "26KontFebruar_IMAx3012_LF.pdf",
   ]
 ---
 

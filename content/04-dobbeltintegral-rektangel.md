@@ -11,6 +11,7 @@ used_in:
     06-anvendelser-dobbeltintegral,
     09-trippelintegraler-kartesisk,
     13-numerisk-integrasjon,
+    20-konservative-felt-potensial,
     22-greens-teorem,
   ]
 sources:
@@ -22,6 +23,8 @@ sources:
     "formelarkpython.py",
     "25Prove_IMAx3012_LF.pdf",
     "26Kont_IMAx3012_LF.pdf",
+    "Forelsening4.pdf",
+    "Formelark_Matte3.pdf",
   ]
 ---
 
@@ -62,7 +65,7 @@ Del rektangelet $R=[a,b]\times[c,d]$ i små ruter med areal $\Delta A=\Delta x\,
 - **Iterasjon som «skiver»** · flytdiagram [Forelesning2.pdf, lysbilde 10]
   - Indre integral: hold $x$ fast og integrer over $y$, som gir en funksjon av $x$. Ytre integral: integrer den funksjonen over $x$ og få et tall. Sidepanel: «som partiellderivasjon».
 - **Interactive plot**: dobbel Riemannsum for $h(x,y)=2-(x^2+y^2)$ over $[-1,1]^2$. Slider: antall ruter $n=m\in\{1,\dots,30\}$, med søylene tegnet og summen vist. Funksjonen og området er fra notatene. [IMAX3012.pdf, s. 18–19]
-  > GAP: notatene oppgir ikke den eksakte verdien av dette integralet. Sammenlign med `dblquad` beregnet i siden.
+  Eksakt verdi 16/3 ≈ 5.333; midtpunktregel gir 6.0000 (n=2), 5.3750 (n=8), 5.3359 (n=32), 5.3335 (n=128). [Forelsening4.pdf, lysbilde 16]
 
 ## Equations
 
