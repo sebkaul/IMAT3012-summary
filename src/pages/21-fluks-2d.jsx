@@ -179,7 +179,7 @@ function WhichNormal() {
         </div>
         <div style={{ textAlign: 'center' }}>
           <Svg w={250} h={220} label="(b) En lukket randkurve mot klokka rundt D, med n̂ ut">
-            <polygon points={pts(F, loop)} style={{ fill: tint('var-e', 14), ...line('var-a', { strokeWidth: 3 }) }} />
+            <polygon points={pts(F, loop)} style={{ ...line('var-a', { strokeWidth: 3 }), fill: tint('var-e', 14) }} />
             <MidArrow F={F} path={loop} s={0.2} />
             <MidArrow F={F} path={loop} s={0.7} />
             {normals.map(([a, n], i) => <Arrow key={i} x1={F.X(a[0])} y1={F.Y(a[1])} x2={F.X(a[0] + 0.38 * n[0])} y2={F.Y(a[1] + 0.38 * n[1])} t="var-d" head={7} />)}
@@ -267,7 +267,7 @@ function PointSource() {
         <Columns>
           <Svg w={340} h={340} label="Punktkilde i origo med en sirkel og utadrettede normaler">
             <Quiver F={F} f={src} nx={13} ny={13} k={0.5} max={0.38} skip={(x, y) => Math.hypot(x, y) < 0.25} />
-            <circle cx={F.X(0)} cy={F.Y(0)} r={a * F.sx} style={{ fill: tint('var-e', 10), ...line('var-a', { strokeWidth: 3 }) }} />
+            <circle cx={F.X(0)} cy={F.Y(0)} r={a * F.sx} style={{ ...line('var-a', { strokeWidth: 3 }), fill: tint('var-e', 10) }} />
             {Array.from({ length: nN }, (_, i) => {
               const t = (i * TAU) / nN + 0.2
               const L = Math.min(1.6, 1 / a) * 0.55
